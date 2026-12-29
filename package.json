@@ -13,7 +13,16 @@
   "bugs": {
     "url": "https://github.com/zakariaf/svg-toolbelt/issues"
   },
-  "main": "dist/index.js",
+  "main": "dist/index.cjs",
+  "exports": {
+    ".": {
+      "types": "./dist/index.d.ts",
+      "import": "./dist/svg-toolbelt.esm.js",
+      "require": "./dist/index.cjs"
+    },
+    "./dist/*": "./dist/*",
+    "./package.json": "./package.json"
+  },
   "module": "dist/svg-toolbelt.esm.js",
   "types": "dist/index.d.ts",
   "unpkg": "dist/svg-toolbelt.cjs.production.min.js",
