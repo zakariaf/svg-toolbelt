@@ -20,7 +20,7 @@ export default defineConfig({
           case 'es':
             return 'svg-toolbelt.esm.js';
           case 'cjs':
-            return 'index.js';
+            return 'index.cjs';
           case 'umd':
             return 'svg-toolbelt.cjs.production.min.js';
           default:
